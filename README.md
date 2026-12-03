@@ -14,6 +14,7 @@
 - [Search Engine & Privacy Tools](#-search-engine--privacy-tools)
 - [Trade-In & Unused Card Liquidity](#-trade-in--unused-card-liquidity)
 - [Deal Communities & Authority Blogs](#-deal-communities--authority-blogs)
+- [Tools & SaaS Promo Stacking](#-tools--saas-promo-stacking)
 - [Contributing](#-contributing)
 - [License](#-license)
 
@@ -110,6 +111,14 @@
 * **[The Krazy Coupon Lady](https://thekrazycouponlady.com)**: Detailed coupon matchups for grocery, pharmacy, and major big-box retailers.
 * **[Southern Savers](https://southernsavers.com)**: Regional grocery store matchups and drug store coupon stacking.
 * **[Everyday Cheapskate](https://everydaycheapskate.com)**: Debt-free living strategies and practical household budgeting advice by Mary Hunt.
+
+---
+
+## 🛠️ Tools & SaaS Promo Stacking
+
+*Software subscriptions where a checkout promo code is the first stacking layer (Layer 1).*
+
+* **[Taskade](https://www.taskade.com/pricing)**: Taskade Genesis turns one prompt into a working app. Describe a CRM, a client portal, an invoice tracker, or a booking page and Taskade builds and hosts it. Code **CYBER** takes 30% off the first payment on a yearly plan for new subscribers (ends December 31, 2026). Type CYBER on the payment page at checkout. Yearly plans only; monthly Starter, Pro, and Business do not qualify.
 
 ---
 
